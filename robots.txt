@@ -1,0 +1,39 @@
+# Keep original photography out of image indexes and automated scrapers.
+User-agent: Googlebot-Image
+Disallow: /images/
+
+User-agent: Bingbot-Image
+Disallow: /images/
+
+User-agent: GPTBot
+Disallow: /images/
+
+User-agent: ChatGPT-User
+Disallow: /images/
+
+User-agent: CCBot
+Disallow: /images/
+
+User-agent: Google-Extended
+Disallow: /images/
+
+User-agent: anthropic-ai
+Disallow: /images/
+
+User-agent: ClaudeBot
+Disallow: /images/
+
+User-agent: PerplexityBot
+Disallow: /images/
+
+User-agent: Bytespider
+Disallow: /images/
+
+User-agent: Amazonbot
+Disallow: /images/
+
+User-agent: meta-externalagent
+Disallow: /images/
+
+User-agent: *
+Disallow: /images/

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AB">
+  <style>
+    rect { fill: #F5F2EC; }
+    text { fill: #1D1B18; }
+    circle { fill: #9A4D36; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #121516; }
+      text { fill: #EAE6DF; }
+      circle { fill: #D47A5E; }
+    }
+  </style>
+  <rect width="64" height="64" rx="14"/>
+  <text x="29" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" font-weight="500" letter-spacing="-1">AB</text>
+  <circle cx="51" cy="41" r="3.2"/>
+</svg>
