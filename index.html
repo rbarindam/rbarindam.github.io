@@ -1,342 +1,1222 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Arindam Biswas</title>
-        <meta content="width=device-width, initial-scale=1" name="viewport" />
-        <link rel="icon" href="images/favicon.png" />
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arindam Biswas — Engineer, Photographer &amp; Observer</title>
+  <meta
+    name="description"
+    content="Portfolio of Arindam Biswas — Principal Software Engineer building distributed backend systems, hobbyist photographer, and student of philosophy and psychology."
+  />
+  <meta name="theme-color" content="#f5f2ec" />
 
-        <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@500&family=Montserrat:wght@300;500;800&family=Noto+Serif:ital@0;1&family=Open+Sans:wght@300;600&display=swap"/>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"/>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp"/>
-        <link rel="stylesheet" href="icons/fontawesome-5/css/all.css"/>
-        <link rel="stylesheet" href="styles/main.css"/>
+  <!-- Open Graph -->
+  <meta property="og:title" content="Arindam Biswas" />
+  <meta
+    property="og:description"
+    content="Principal Software Engineer · Hobbyist Photographer · Philosophy &amp; Psychology"
+  />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="noimageindex, noarchive" />
+  <meta name="copyright" content="© 2026 Arindam Biswas. All rights reserved." />
 
-        <script src="scripts/library/jquery-3.6.0.min.js"></script>
-        <script src="scripts/main.js"></script>
-    </head>
-    <body>
-        <div id="home">
-            <section class="navigation">
-                <div class="container">
-                    <nav class="menu">
-                        <a href="#home" class="in-link">Home</a>
-                        <a href="#about" class="in-link">About</a>
-                        <a href="#experience" class="in-link">Experience</a>
-                        <a href="#more" class="in-link">More</a>
-                    </nav>
-                </div>
-            </section>
-            <section class="page-block page-intro">
-                <div class="container container-intro">
-                    <div class="info-contact">
-                        <h1 class="title">
-                            <span class="title-tag">I'm</span>
-                            <label class="title-main">Arindam Biswas</label>
-                        </h1>
-                        <div class="location">
-                            <label class="location-info">
-                                <span class="material-icons-outlined">place</span>
-                                <span class="info-text">Siliguri, India</span>
-                            </label>
-                        </div>
-                        <div class="skills">
-                            <label class="skill">BACK-END DEVELOPER</label><label class="skill">WEB</label><label class="skill">DESKTOP</label>
-                        </div>
-                        <div class="social" style="left: -1mm;">
-                            <a href="mailto:rb.arindam+github.io@gmail.com" class="social-link" target="_blank">
-                                <i class="fas fa-at"></i>
-                            </a>
-                            <a href="https://github.com/rbarindam/" class="social-link" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/in/arindam-biswas/" class="social-link" target="_blank">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
-        <div id="about">
-            <section class="page-block page-about">
-                <div class="container container-about">
-                    <h3 class="section-title">About</h3>
-                    <div class="overview-grid">
-                        <div class="dp-container">
-                            <img src="images/me-640x640.jpg" alt="AB" class="dp"/>
-                        </div>
-                        <article class="brief-description">
-                            <p>
-                                I enjoy creation. I love simplicity, and I'm ready to smash my head for it.
-                                I enjoy taking complex and monotonous works, and turning them into simple, easy and elegant piece of creative work.
-                                The ability that comes with coding has always fascinated me.
-                                I love it, and I always strive to write elegant and efficient code, whether it be Java, JavaScript, Mongo, or Oracle queries.
-                            </p>
-                            <p>
-                                When I'm not coding or pushing pixels, you'll find me enjoying my life in peace.
-                                Although I might really be wondering around the Multiverse most of those times.
-                            </p>
-                        </article>
-                        <div class="about-contacts">
-                            <div class="titled-info">
-                                <h4 class="info-title">NAME</h4>
-                                <label class="info-text">Arindam Biswas</label>
-                            </div>
-                            <div class="titled-info">
-                                <h4 class="info-title">ADDRESS</h4>
-                                <label class="info-text" style="margin-left: -1px;">Siliguri, India</label>
-                            </div>
-                            <div class="social" style="left: -1mm;">
-                                <a href="mailto:rb.arindam+github.io@gmail.com" class="social-link" target="_blank">
-                                    <i class="fas fa-at"></i>
-                                </a>
-                                <a href="https://github.com/rbarindam/" class="social-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://www.linkedin.com/in/arindam-biswas/" class="social-link" target="_blank">
-                                    <i class="fab fa-linkedin-in"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="skill-ratings">
-                            <div class="skill-rating" id="skill-rating-java">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-rest">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-spring">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-microservices">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-kafka">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-mongo">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-oracle">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-jpa">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-html-css">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-javascript">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="contact-buttons">
-                        <a href="#contact" class="contact-button contact-me">CONTACT ME</a>
-                        <a href="https://1drv.ms/b/s!AhYhGvZpW3XQjb90Uo0z46KVb6t3Wg?e=6XSoNN" target="_blank" class="contact-button download-cv">DOWNLOAD MY CV</a>
-                    </div>
-                </div>
-            </section>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fonts: Newsreader (editorial serif), Inter (clean sans), JetBrains Mono (indices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Apply saved theme before paint to prevent light/dark flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.dataset.theme = saved;
+        }
+        var isDark =
+          saved === "dark" ||
+          (saved !== "light" &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.content = isDark ? "#0e1011" : "#f5f2ec";
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header --------------------------------------------------------------- -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Arindam Biswas home">
+        <span>Arindam Biswas</span><span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="#gallery">Photography</a>
+          <a class="nav-link" href="#resume">Resume</a>
+          <a class="nav-link" href="#notes">Notes</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Color theme: Auto"
+          title="Switch color theme (Auto / Light / Dark)"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"></path>
+            </svg>
+          </span>
+          <span class="theme-label" id="theme-label">Auto</span>
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8"></line>
+            <line x1="4" y1="16" x2="20" y2="16"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <nav class="mobile-nav-links" aria-label="Mobile">
+      <a href="#gallery">Photography</a>
+      <a href="#resume">Resume</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-nav-meta">
+      <span>Bangalore, India · Principal Software Engineer</span>
+      <div class="mobile-nav-socials">
+        <a href="mailto:rb.arindam+github.io@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/arindam-biswas/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/rbarindam/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero ----------------------------------------------------------------- -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Principal Engineer · Photographer · Observer</p>
+          <h1 class="hero-title">Arindam<br /><em>Biswas</em></h1>
+          <p class="hero-statement">
+            I design quiet, high-throughput backend systems that turn chaos into
+            structure—and wander with a camera for fog, shadow, and unguarded moments.
+          </p>
+          <p class="hero-meta">
+            <span>Bangalore, India</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>11+ yrs in distributed systems</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Philosophy &amp; psychology</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="mailto:rb.arindam+github.io@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
+              <span>Email Me</span>
+            </a>
+            <a class="btn btn--secondary" href="https://www.linkedin.com/in/arindam-biswas/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="text-link" href="#gallery">
+              <span>Selected frames</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"></path>
+                <path d="m19 12-7 7-7-7"></path>
+              </svg>
+            </a>
+          </div>
         </div>
 
-        <div id="experience">
-            <section class="page-block page-experience">
-                <div class="container container-experience">
-                    <div class="experience-block professional">
-                        <h4 class="section-title">Professional Experience</h4>
-                        <div class="experience-item">
-                            <span class="material-icons-sharp">business_center</span>
-                            <h5 class="experience-title">
-                                <label class="company">EY</label><label class="job-title">Java Microservices Developer</label>
-                            </h5>
-                            <div class="experience-subtitles">
-                                <label class="experience-subtitle">2021, May - Present</label><label class="experience-subtitle">Inventory Management</label>
-                            </div>
-                            <ul class="experience-details">
-                                <li>Collaborate and coordinate to build and support new requirements</li>
-                                <li>Develop web servcies using Java, Spring Boot, JPA, Microservices, Kafka, MongoDB, Oracle</li>
-                                <li>Engineer &amp; develop high performing and scalable services processing records in millions of data within fraction of acceptable SLA</li>
-                                <li>Build Automation framework to work with Git, GitLab, Cloud Foundry seemlessly to automate frequent DevOps upgrades or similar changes/actions across hundreds of projects</li>
-                            </ul>
-                        </div>
-                        <div class="experience-item">
-                            <span class="material-icons-sharp">business_center</span>
-                            <h5 class="experience-title">
-                                <label class="company">LTI</label><label class="job-title">Java Full Stack Developer</label>
-                            </h5>
-                            <div class="experience-subtitles">
-                                <label class="experience-subtitle">2018, Nov - 2021, May</label><label class="experience-subtitle">Banking</label>
-                            </div>
-                            <ul class="experience-details">
-                                <li>Business communications, requirement gathering &amp; analysis</li>
-                                <li>Coordinate across teams to build sustainable solution</li>
-                                <li>Develop full stack applications using Java, Spring, Hibernate, JavaScript, jQuery, Oracle</li>
-                                <li>Enhance, Bugfix and deploy new requirements as they arrive</li>
-                            </ul>
-                        </div>
-                        <div class="experience-item">
-                            <span class="material-icons-sharp">business_center</span>
-                            <h5 class="experience-title">
-                                <label class="company">Citius Tech</label><label class="job-title">Java Full Stack Developer</label>
-                            </h5>
-                            <div class="experience-subtitles">
-                                <label class="experience-subtitle">2018, May - Sept</label><label class="experience-subtitle">Healthcare</label>
-                            </div>
-                            <ul class="experience-details">
-                                <li>Work in Agile team to build quick-paced development requirements</li>
-                                <li>Build smooth, lag-free and attractive front end UX/UI</li>
-                                <li>Develop full stack applications using Java, Spring, Hibernate, Oracle, Angular</li>
-                            </ul>
-                        </div>
-                        <div class="experience-item">
-                            <span class="material-icons-sharp">business_center</span>
-                            <h5 class="experience-title">
-                                <label class="company">Accenture</label><label class="job-title">Java Backend Developer</label>
-                            </h5>
-                            <div class="experience-subtitles">
-                                <label class="experience-subtitle">2015, Apr - 2018, May</label><label class="experience-subtitle">Retail Banking</label>
-                            </div>
-                            <ul class="experience-details">
-                                <li>Business communications, requirement gathering &amp; analysis</li>
-                                <li>Design, Redesign &amp; develop extremely optimized batch applications, super exceeding expectations</li>
-                                <li>Develop optimized backend applications using Java, Spring, JPA, Oracle, Apache Wink</li>
-                                <li>Develop integration testing to cover web services using SoapUI</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="experience-block education">
-                        <h4 class="section-title">Education</h4>
-                        <div class="experience-item">
-                            <span class="material-icons-sharp">school</span>
-                            <h5 class="experience-title">
-                                <label class="company">University Institute of Technology</label><label class="job-title">Information Technology</label>
-                            </h5>
-                            <div class="experience-subtitles">
-                                <label class="experience-subtitle">2010 - 2014</label><label class="experience-subtitle">Burdwan University</label>
-                            </div>
-                            <ul class="experience-details">
-                                <li>Software Engineering</li>
-                                <li>Learnt Java, C, C++, Data Structure, Oracle, Internet Technology</li>
-                                <li style="transform: scaleY(.9);">TCPA 72.7</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </section>
+        <figure class="hero-figure">
+          <button
+            class="hero-plate-btn"
+            type="button"
+            data-open-slug="through-the-truss"
+            aria-label="Inspect photograph: Through the Truss"
+          >
+            <span class="hero-plate-inner">
+              <img class="protected-media" src="images/photos/thumbs/through-the-truss.jpg" alt="Three people walking down a symmetrical steel railway truss bridge beside a glowing red signal light toward distant green trees" width="1051" height="1600" draggable="false" fetchpriority="high" />
+            </span>
+          </button>
+          <figcaption class="hero-caption">
+            <span>Plate 20 — Through the Truss</span>
+            <span>View frame</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Photography Gallery -------------------------------------------------- -->
+    <!--
+      To add a new photo:
+      1. Drop full image into images/photos/<slug>.jpg and smaller preview in images/photos/thumbs/<slug>.jpg
+      2. Copy any <figure class="photo-card"> block below and adjust data-* attributes.
+    -->
+    <section class="section-band section-band--subtle" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Photography</p>
+            <h2 class="section-title">Frames of <em>stillness</em> &amp; passage</h2>
+          </div>
+          <p class="section-lead">
+            Hobbyist observations gathered between trains, monsoons, and quiet afternoons—drawn
+            to light that lingers and stories left unspoken. Tap any frame to inspect it full-size.
+          </p>
         </div>
-        
-        <div id="more">
-            <section class="page-block page-more">
-                <div class="container container-more">
-                    <h3 class="section-title">More</h3>
-                    <div class="block-items">
-                        <div class="block-item personality">
-                            <h4 class="block-title">
-                                <span class="block-title-icon material-icons-outlined">self_improvement</span>
-                                <label class="block-title-text">Personality</label>
-                            </h4>
-                            <div class="hashtags">
-                                <label class="hashtag">philosophical</label>
-                                <label class="hashtag">witty</label>
-                                <label class="hashtag">fearless</label>
-                                <label class="hashtag">dynamic</label>
-                                <label class="hashtag">organized</label>
-                                <label class="hashtag">teamwork</label>
-                                <label class="hashtag">good-listener</label>
-                            </div>
-                        </div>
-                        <div class="block-item language">
-                            <h4 class="block-title">
-                                <span class="block-title-icon material-icons-outlined">public</span>
-                                <label class="block-title-text">Language</label>
-                            </h4>
-                            <div class="skill-rating" id="skill-rating-bangla">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-english">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                            <div class="skill-rating" id="skill-rating-hindi">
-                                <h4 class="progress-title"></h4>
-                                <div class="progress-bar">
-                                    <label class="progress-pop font-numeric"></label>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="block-item personality">
-                            <h4 class="block-title">
-                                <span class="block-title-icon material-icons-outlined">accessibility_new</span>
-                                <label class="block-title-text">Interests</label>
-                            </h4>
-                            <div class="hashtags">
-                                <label class="hashtag">anime</label>
-                                <label class="hashtag">lofi music</label>
-                                <label class="hashtag">nature</label>
-                                <label class="hashtag">forest</label>
-                                <label class="hashtag">mountains</label>
-                                <label class="hashtag">physics</label>
-                                <label class="hashtag">sci-fi ideas</label>
-                            </div>
-                        </div>
-                    </div>
-                    <h3 class="section-title" id="contact">Contact</h3>
-                    <h3 class="section-highlight">Do not hesitate to contact me.</h3>
-                    
-                    <div class="social">
-                        <a href="https://github.com/rbarindam/" class="social-link" target="_blank">
-                            <i class="fab fa-github"></i>
-                            <label class="link-title">GitHub</label>
-                        </a>
-                        <a href="mailto:rb.arindam+github.io@gmail.com" class="social-link" target="_blank">
-                            <i class="fas fa-at"></i>
-                            <label class="link-title">Email Me</label>
-                        </a>
-                        <a href="https://www.linkedin.com/in/arindam-biswas/" class="social-link" target="_blank">
-                            <i class="fab fa-linkedin-in"></i>
-                            <label class="link-title">Linkedin</label>
-                        </a>
-                    </div>
-                </div>
-            </section>
-            <hr class="end-line"/>
+
+        <div class="gallery-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter photographs by series">
+            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">
+              <span>All</span><span class="count">36</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="atmosphere">
+              <span>Atmosphere</span><span class="count">12</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="people">
+              <span>People</span><span class="count">11</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="places">
+              <span>Places</span><span class="count">12</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="still">
+              <span>Still &amp; Study</span><span class="count">8</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="monochrome">
+              <span>Monochrome</span><span class="count">4</span>
+            </button>
+          </div>
+          <span class="gallery-status" id="gallery-status">36 plates</span>
         </div>
-    </body>
+
+        <!-- Curated editorial rows (flex ratio equals native width/height => zero cropping) -->
+        <div class="gallery-curated" id="gallery-curated">
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.777;"
+              data-slug="mystic-forest"
+              data-index="01"
+              data-categories="atmosphere"
+              data-title="Mystic Forest"
+              data-note="Prayer flags and mist dissolving tall pines into distance—where direction matters less than presence."
+              data-full="images/photos/mystic-forest.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Mystic Forest">
+                <img class="protected-media" src="images/photos/thumbs/mystic-forest.jpg" alt="A lone hiker walking along a misty pine forest road strung with colorful prayer flags beneath a wooden Mystic Forest Trekking sign" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Mystic Forest</span><span class="photo-index">01</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.0;"
+              data-slug="in-conversation"
+              data-index="02"
+              data-categories="people monochrome"
+              data-title="In Conversation"
+              data-note="A paused gesture in monochrome—how much of human thought arrives before a single word is spoken."
+              data-full="images/photos/in-conversation.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: In Conversation">
+                <img class="protected-media" src="images/photos/thumbs/in-conversation.jpg" alt="Black-and-white side profile portrait of an older man with glasses and beard raising his hand mid-thought" width="786" height="786" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">In Conversation</span><span class="photo-index">02</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 2.139;"
+              data-slug="old-malda-junction"
+              data-index="03"
+              data-categories="atmosphere places"
+              data-title="Old Malda Junction"
+              data-note="Early fog softening steel rails and yellow canopy alike; a stranger leaning out toward the next departure."
+              data-full="images/photos/old-malda-junction.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Old Malda Junction">
+                <img class="protected-media" src="images/photos/thumbs/old-malda-junction.jpg" alt="View from a train window looking down foggy tracks toward Old Malda Junction station canopy while a passenger leans out ahead" width="1296" height="606" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Old Malda Junction</span><span class="photo-index">03</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 0.667;"
+              data-slug="cathedral-of-pines"
+              data-index="04"
+              data-categories="atmosphere people"
+              data-title="Cathedral of Pines"
+              data-note="Four small pauses inside towering vertical light—scale makes ordinary company feel quietly sacred."
+              data-full="images/photos/cathedral-of-pines.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Cathedral of Pines">
+                <img class="protected-media" src="images/photos/thumbs/cathedral-of-pines.jpg" alt="Four people standing beneath towering blue-green pine trunks bathed in luminous mountain mist" width="724" height="1086" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Cathedral of Pines</span><span class="photo-index">04</span></span>
+              </button>
+            </figure>
+
+            <div class="gallery-col" style="flex: 1.28;">
+              <figure
+                class="photo-card reveal"
+                style="flex: 1;"
+                data-slug="misty-pines"
+                data-index="05"
+                data-categories="atmosphere"
+                data-title="Into the Mist"
+                data-note="Each ridge of conifers fades a shade lighter, turning solid forest into pure gradient."
+                data-full="images/photos/misty-pines.jpg"
+              >
+                <button class="photo-trigger" type="button" aria-label="View photo: Into the Mist">
+                  <img class="protected-media" src="images/photos/thumbs/misty-pines.jpg" alt="Dense rows of conical pine trees vanishing layer by layer into bright teal-white mountain fog" width="1254" height="627" draggable="false" loading="lazy" decoding="async" />
+                  <span class="photo-overlay"><span class="photo-title">Into the Mist</span><span class="photo-index">05</span></span>
+                </button>
+              </figure>
+
+              <div class="gallery-subrow">
+                <figure
+                  class="photo-card reveal"
+                  style="flex: 1.777;"
+                  data-slug="still-water"
+                  data-index="06"
+                  data-categories="atmosphere"
+                  data-title="Still Water"
+                  data-note="Low clouds hovering above a mirrored lake—when surface noise settles, everything reflects truthfully."
+                  data-full="images/photos/still-water.jpg"
+                >
+                  <button class="photo-trigger" type="button" aria-label="View photo: Still Water">
+                    <img class="protected-media" src="images/photos/thumbs/still-water.jpg" alt="Mist drifting across a hillside town and tall trees reflected calmly in a dark green lake with a small blue boat" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                    <span class="photo-overlay"><span class="photo-title">Still Water</span><span class="photo-index">06</span></span>
+                  </button>
+                </figure>
+
+                <figure
+                  class="photo-card reveal"
+                  style="flex: 1.777;"
+                  data-slug="wild-daisies"
+                  data-index="07"
+                  data-categories="still"
+                  data-title="Wild Daisies"
+                  data-note="Persistence needs no permission—small white blooms quietly holding ground against mossy stone."
+                  data-full="images/photos/wild-daisies.jpg"
+                >
+                  <button class="photo-trigger" type="button" aria-label="View photo: Wild Daisies">
+                    <img class="protected-media" src="images/photos/thumbs/wild-daisies.jpg" alt="Small white and blush wild daisies blooming across dark foliage beside a weathered mossy stone wall" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                    <span class="photo-overlay"><span class="photo-title">Wild Daisies</span><span class="photo-index">07</span></span>
+                  </button>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.777;"
+              data-slug="sindoor"
+              data-index="08"
+              data-categories="people"
+              data-title="Vermilion Ritual"
+              data-note="A quiet gesture of devotion amid white shola ornament—the weight of ritual carried lightly in color."
+              data-full="images/photos/sindoor.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Vermilion Ritual">
+                <img class="protected-media" src="images/photos/thumbs/sindoor.jpg" alt="A woman in a red sari applying vermilion to the forehead of a clay Durga idol framed in intricate white shola work" width="1600" height="900" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Vermilion Ritual</span><span class="photo-index">08</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.778;"
+              data-slug="quiet-balcony"
+              data-index="09"
+              data-categories="people"
+              data-title="Quiet Balcony"
+              data-note="Hands folded over a railing in afternoon light; solitude doesn’t always look like loneliness."
+              data-full="images/photos/quiet-balcony.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Quiet Balcony">
+                <img class="protected-media" src="images/photos/thumbs/quiet-balcony.jpg" alt="An older man in a white t-shirt leaning thoughtfully over a brown balcony railing draped with a towel" width="1600" height="900" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Quiet Balcony</span><span class="photo-index">09</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.78;"
+              data-slug="after-hours-lobby"
+              data-index="10"
+              data-categories="people places"
+              data-title="After Hours"
+              data-note="Golden glass towering over a single still silhouette—the quiet exhale after the city empties out."
+              data-full="images/photos/after-hours-lobby.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: After Hours">
+                <img class="protected-media" src="images/photos/thumbs/after-hours-lobby.jpg" alt="A solitary silhouette standing inside a glowing golden glass lobby at night" width="1232" height="692" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">After Hours</span><span class="photo-index">10</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="rain-and-amber"
+              data-index="11"
+              data-categories="places"
+              data-title="One Lit Floor"
+              data-note="One amber room glowing through cool fluorescent glass and falling rain—presence standing out against repetition."
+              data-full="images/photos/rain-and-amber.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: One Lit Floor">
+                <img class="protected-media" src="images/photos/thumbs/rain-and-amber.jpg" alt="A single warm amber-lit office floor contrasting against cool blue darkened windows during night rain" width="1232" height="694" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">One Lit Floor</span><span class="photo-index">11</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="amber-stillness"
+              data-index="12"
+              data-categories="still"
+              data-title="Amber Stillness"
+              data-note="Warm light poured over pale ceramic and dry grass; domestic calm built out of shadow and temperature."
+              data-full="images/photos/amber-stillness.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Amber Stillness">
+                <img class="protected-media" src="images/photos/thumbs/amber-stillness.jpg" alt="A glowing amber table lamp next to a white ceramic donut vase holding dried pampas grass" width="1182" height="666" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Amber Stillness</span><span class="photo-index">12</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <div class="gallery-col" style="flex: 1.184;">
+              <figure
+                class="photo-card reveal"
+                style="flex: 1;"
+                data-slug="lake-and-pines"
+                data-index="13"
+                data-categories="atmosphere"
+                data-title="Across the Lake"
+                data-note="Still ripples holding a whole red-roofed hillside and tall pines in quiet balance."
+                data-full="images/photos/lake-and-pines.jpg"
+              >
+                <button class="photo-trigger" type="button" aria-label="View photo: Across the Lake">
+                  <img class="protected-media" src="images/photos/thumbs/lake-and-pines.jpg" alt="Red hillside buildings and tall pine trees reflected across a dark rippled green lake with a small paddle boat" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                  <span class="photo-overlay"><span class="photo-title">Across the Lake</span><span class="photo-index">13</span></span>
+                </button>
+              </figure>
+
+              <div class="gallery-subrow">
+                <figure
+                  class="photo-card reveal"
+                  style="flex: 1.777;"
+                  data-slug="red-rowboat"
+                  data-index="14"
+                  data-categories="people"
+                  data-title="Red Rowboat"
+                  data-note="Seen from above, a painted hull turns into a drifting room carved gently into dark water."
+                  data-full="images/photos/red-rowboat.jpg"
+                >
+                  <button class="photo-trigger" type="button" aria-label="View photo: Red Rowboat">
+                    <img class="protected-media" src="images/photos/thumbs/red-rowboat.jpg" alt="Overhead view of passengers resting inside a red rowboat with a yellow corrugated canopy floating on rippled green water" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                    <span class="photo-overlay"><span class="photo-title">Red Rowboat</span><span class="photo-index">14</span></span>
+                  </button>
+                </figure>
+
+                <figure
+                  class="photo-card reveal"
+                  style="flex: 1.774;"
+                  data-slug="red-glow"
+                  data-index="15"
+                  data-categories="still"
+                  data-title="Red Glow"
+                  data-note="A small indicator light in a dark room—quiet technology waiting to return you to yourself."
+                  data-full="images/photos/red-glow.jpg"
+                >
+                  <button class="photo-trigger" type="button" aria-label="View photo: Red Glow">
+                    <img class="protected-media" src="images/photos/thumbs/red-glow.jpg" alt="Close-up of matte dark fabric over-ear headphones resting on a dark surface with a subtle red indicator light glowing" width="1132" height="638" draggable="false" loading="lazy" decoding="async" />
+                    <span class="photo-overlay"><span class="photo-title">Red Glow</span><span class="photo-index">15</span></span>
+                  </button>
+                </figure>
+              </div>
+            </div>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 0.8;"
+              data-slug="namo-buddha"
+              data-index="16"
+              data-categories="atmosphere places"
+              data-title="Namo Buddha"
+              data-note="A timber A-frame holding warmth while fog wraps the monastery behind it into rumor."
+              data-full="images/photos/namo-buddha.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Namo Buddha">
+                <img class="protected-media" src="images/photos/thumbs/namo-buddha.jpg" alt="An A-frame café with a namo buddha sign in teal mountain mist below a fog-shrouded monastery" width="1280" height="1600" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Namo Buddha</span><span class="photo-index">16</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 2.391;"
+              data-slug="blue-boat-crossing"
+              data-index="17"
+              data-categories="atmosphere"
+              data-title="Blue Boat Crossing"
+              data-note="Two vessels sharing a wide quiet green—distance measured in ripples rather than miles."
+              data-full="images/photos/blue-boat-crossing.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Blue Boat Crossing">
+                <img class="protected-media" src="images/photos/thumbs/blue-boat-crossing.jpg" alt="Wide panoramic view of a blue canopy boat and a distant rowboat crossing a rippled emerald lake" width="1370" height="573" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Blue Boat Crossing</span><span class="photo-index">17</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="copper-facade"
+              data-index="18"
+              data-categories="places"
+              data-title="Copper Facade"
+              data-note="Repeated curved plates catching soft dusk and teal interior light—architecture behaving like rhythm."
+              data-full="images/photos/copper-facade.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Copper Facade">
+                <img class="protected-media" src="images/photos/thumbs/copper-facade.jpg" alt="Sculptural curved bronze-toned building facade reflecting teal interior light across repeating balconies" width="1182" height="666" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Copper Facade</span><span class="photo-index">18</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="just-one-more-game"
+              data-index="19"
+              data-categories="places monochrome"
+              data-title="Just One More Game"
+              data-note="Monochrome neon teasing restlessness beside an empty doorway and a lone passerby."
+              data-full="images/photos/just-one-more-game.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Just One More Game">
+                <img class="protected-media" src="images/photos/thumbs/just-one-more-game.jpg" alt="Black-and-white cinema lobby with a neon sign reading Game On and Just One More Game as a lone man walks past" width="1182" height="666" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Just One More Game</span><span class="photo-index">19</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 0.657;"
+              data-slug="through-the-truss"
+              data-index="20"
+              data-categories="people places"
+              data-title="Through the Truss"
+              data-note="Rigid steel symmetry framing an ordinary walk; structure exists to carry us somewhere softer."
+              data-full="images/photos/through-the-truss.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Through the Truss">
+                <img class="protected-media" src="images/photos/thumbs/through-the-truss.jpg" alt="Three people walking down a symmetrical steel railway truss bridge beside a glowing red signal light toward distant green trees" width="1051" height="1600" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Through the Truss</span><span class="photo-index">20</span></span>
+              </button>
+            </figure>
+
+            <div class="gallery-col" style="flex: 1.054;">
+              <figure
+                class="photo-card reveal"
+                style="flex: 1;"
+                data-slug="telephone-exchange"
+                data-index="21"
+                data-categories="places"
+                data-title="Telephone Exchange"
+                data-note="Mint walls, dusty peach pillars, and moss-softened gates—memory preserved in public architecture."
+                data-full="images/photos/telephone-exchange.jpg"
+              >
+                <button class="photo-trigger" type="button" aria-label="View photo: Telephone Exchange">
+                  <img class="protected-media" src="images/photos/thumbs/telephone-exchange.jpg" alt="A mint green and peach BSNL Telephone Exchange building viewed through open mossy iron gates under overhanging branches" width="1600" height="1067" draggable="false" loading="lazy" decoding="async" />
+                  <span class="photo-overlay"><span class="photo-title">Telephone Exchange</span><span class="photo-index">21</span></span>
+                </button>
+              </figure>
+
+              <div class="gallery-subrow">
+                <figure
+                  class="photo-card reveal"
+                  style="flex: 1.778;"
+                  data-slug="domestic-geometry"
+                  data-index="22"
+                  data-categories="still monochrome"
+                  data-title="Domestic Geometry"
+                  data-note="Afternoon shadows turning an ordinary kitchen counter into a quiet study in form and repetition."
+                  data-full="images/photos/domestic-geometry.jpg"
+                >
+                  <button class="photo-trigger" type="button" aria-label="View photo: Domestic Geometry">
+                    <img class="protected-media" src="images/photos/thumbs/domestic-geometry.jpg" alt="Black-and-white photograph of dramatic window shadows cast across a white kitchen mixer grinder and glass bottles" width="1104" height="621" draggable="false" loading="lazy" decoding="async" />
+                    <span class="photo-overlay"><span class="photo-title">Domestic Geometry</span><span class="photo-index">22</span></span>
+                  </button>
+                </figure>
+
+                <figure
+                  class="photo-card reveal"
+                  style="flex: 1.777;"
+                  data-slug="late-hours"
+                  data-index="23"
+                  data-categories="still monochrome"
+                  data-title="Late Hours"
+                  data-note="A blank bright screen waiting for order—the familiar quiet between problem and architecture."
+                  data-full="images/photos/late-hours.jpg"
+                >
+                  <button class="photo-trigger" type="button" aria-label="View photo: Late Hours">
+                    <img class="protected-media" src="images/photos/thumbs/late-hours.jpg" alt="Black-and-white photograph of a dark desk lit by a bright glowing laptop screen alongside a compact keyboard, mouse, and headphones" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                    <span class="photo-overlay"><span class="photo-title">Late Hours</span><span class="photo-index">23</span></span>
+                  </button>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="twilight-silhouette"
+              data-index="24"
+              data-categories="atmosphere people"
+              data-title="Twilight Silhouette"
+              data-note="Soft pink clouds, suspended color, and one person absorbed in their own small glowing world."
+              data-full="images/photos/twilight-silhouette.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Twilight Silhouette">
+                <img class="protected-media" src="images/photos/thumbs/twilight-silhouette.jpg" alt="Silhouette of a person reading on a stone wall beneath a tree and glowing rainbow light tubes at pastel dusk" width="1182" height="666" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Twilight Silhouette</span><span class="photo-index">24</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.777;"
+              data-slug="before-the-storm"
+              data-index="25"
+              data-categories="atmosphere"
+              data-title="Before the Storm"
+              data-note="A palm leaning into violet weather while a bright flag holds its ground against the approaching sky."
+              data-full="images/photos/before-the-storm.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Before the Storm">
+                <img class="protected-media" src="images/photos/thumbs/before-the-storm.jpg" alt="A wind-bent palm tree and bright saffron flag silhouetted against dramatic violet-grey monsoon clouds" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Before the Storm</span><span class="photo-index">25</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="monsoon-crane"
+              data-index="26"
+              data-categories="places"
+              data-title="Monsoon Crane"
+              data-note="Steel ambition reaching upward under bruised evening clouds and a restless flag."
+              data-full="images/photos/monsoon-crane.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Monsoon Crane">
+                <img class="protected-media" src="images/photos/thumbs/monsoon-crane.jpg" alt="A tall construction crane silhouetted beneath dark monsoon clouds above a waving tricolor flag and illuminated billboard" width="1232" height="694" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Monsoon Crane</span><span class="photo-index">26</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="cement-dusk"
+              data-index="27"
+              data-categories="places"
+              data-title="Cement &amp; Dusk"
+              data-note="Heavy industry briefly softened by lavender twilight—utility wearing accidental poetry."
+              data-full="images/photos/cement-dusk.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Cement &amp; Dusk">
+                <img class="protected-media" src="images/photos/thumbs/cement-dusk.jpg" alt="A JSW Cement tanker truck and industrial silos silhouetted against a soft lavender and violet dusk sky" width="1182" height="666" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Cement &amp; Dusk</span><span class="photo-index">27</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.78;"
+              data-slug="overcast-flyover"
+              data-index="28"
+              data-categories="places"
+              data-title="Overcast Flyover"
+              data-note="An ordinary commute held between heavy skies and stacked concrete living."
+              data-full="images/photos/overcast-flyover.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Overcast Flyover">
+                <img class="protected-media" src="images/photos/thumbs/overcast-flyover.jpg" alt="Traffic moving along an elevated highway flyover beneath brooding overcast clouds with apartment towers behind" width="1232" height="692" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Overcast Flyover</span><span class="photo-index">28</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 2.576;"
+              data-slug="layered-ridges"
+              data-index="29"
+              data-categories="atmosphere"
+              data-title="Layered Ridges"
+              data-note="Mountains receding into atmospheric perspective—each ridge a reminder of how small our urgencies are."
+              data-full="images/photos/layered-ridges.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Layered Ridges">
+                <img class="protected-media" src="images/photos/thumbs/layered-ridges.jpg" alt="Panoramic view of layered blue-green mountain ridges beneath heavy pale clouds with a lone telecom tower peeking above dark treetops" width="1422" height="552" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Layered Ridges</span><span class="photo-index">29</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.766;"
+              data-slug="beneath-the-canopy"
+              data-index="30"
+              data-categories="people"
+              data-title="Beneath the Canopy"
+              data-note="Two figures framed by dark arches of foliage, walking toward a sunlit opening—ease found in company."
+              data-full="images/photos/beneath-the-canopy.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Beneath the Canopy">
+                <img class="protected-media" src="images/photos/thumbs/beneath-the-canopy.jpg" alt="Two women walking away down a shadowed tree-lined lane toward bright daylight, one in a vivid pink and gold sari" width="1178" height="667" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Beneath the Canopy</span><span class="photo-index">30</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.777;"
+              data-slug="against-the-light"
+              data-index="31"
+              data-categories="people"
+              data-title="Against the Light"
+              data-note="Exposure isn’t about revealing everything; shadow keeps the parts of a person that belong to them."
+              data-full="images/photos/against-the-light.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Against the Light">
+                <img class="protected-media" src="images/photos/thumbs/against-the-light.jpg" alt="Soft backlit silhouette portrait of a woman looking down at her phone beside a sunlit window" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Against the Light</span><span class="photo-index">31</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.6;"
+              data-slug="yellow-tree-cottage"
+              data-index="32"
+              data-categories="atmosphere places"
+              data-title="Hillside &amp; Yellow Tree"
+              data-note="One pale splash of yellow holding its own against an overcast slope and shifting grey sky."
+              data-full="images/photos/yellow-tree-cottage.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Hillside &amp; Yellow Tree">
+                <img class="protected-media" src="images/photos/thumbs/yellow-tree-cottage.jpg" alt="A small thatched-roof cottage beside green trees and one blooming yellow tree on a misty terraced hillside" width="1600" height="1000" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Hillside &amp; Yellow Tree</span><span class="photo-index">32</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.777;"
+              data-slug="between-the-letters"
+              data-index="33"
+              data-categories="people"
+              data-title="Between the Letters"
+              data-note="Small hands gripping oversized meaning—curiosity always arrives before definitions do."
+              data-full="images/photos/between-the-letters.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Between the Letters">
+                <img class="protected-media" src="images/photos/thumbs/between-the-letters.jpg" alt="Young child seen from behind gripping giant yellow sculpted letters R and A" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Between the Letters</span><span class="photo-index">33</span></span>
+              </button>
+            </figure>
+          </div>
+
+          <div class="gallery-row">
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.777;"
+              data-slug="paused-by-the-river"
+              data-index="34"
+              data-categories="still"
+              data-title="Paused by the River"
+              data-note="Worn canvas shoes resting on a warm boulder—proof that someone chose to stay a little longer."
+              data-full="images/photos/paused-by-the-river.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Paused by the River">
+                <img class="protected-media" src="images/photos/thumbs/paused-by-the-river.jpg" alt="A pair of dark high-top canvas sneakers resting on a sunlit river boulder in front of sparkling rushing water" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Paused by the River</span><span class="photo-index">34</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.775;"
+              data-slug="new-life"
+              data-index="35"
+              data-categories="still"
+              data-title="New Life"
+              data-note="Fragility tucked patiently inside woven twigs and evergreen cover—quiet resilience before flight."
+              data-full="images/photos/new-life.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: New Life">
+                <img class="protected-media" src="images/photos/thumbs/new-life.jpg" alt="A tiny fledgling bird sleeping inside a woven twig nest nestled deep inside green cedar branches" width="1182" height="666" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">New Life</span><span class="photo-index">35</span></span>
+              </button>
+            </figure>
+
+            <figure
+              class="photo-card reveal"
+              style="flex: 1.777;"
+              data-slug="wall-of-ivy"
+              data-index="36"
+              data-categories="still"
+              data-title="Wall of Ivy"
+              data-note="An organic system growing without a blueprint, solving for sunlight one leaf at a time."
+              data-full="images/photos/wall-of-ivy.jpg"
+            >
+              <button class="photo-trigger" type="button" aria-label="View photo: Wall of Ivy">
+                <img class="protected-media" src="images/photos/thumbs/wall-of-ivy.jpg" alt="Dense tapestry of green and sunlit chartreuse ivy leaves covering an entire wall" width="1182" height="665" draggable="false" loading="lazy" decoding="async" />
+                <span class="photo-overlay"><span class="photo-title">Wall of Ivy</span><span class="photo-index">36</span></span>
+              </button>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Populated dynamically by main.js when a filter tab other than All is selected -->
+        <div class="gallery-filtered" id="gallery-filtered" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Miniature Resume ----------------------------------------------------- -->
+    <section class="section-band" id="resume">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Miniature Resume</p>
+            <h2 class="section-title">Systems, scale &amp; <em>clarity</em></h2>
+          </div>
+          <p class="section-lead">
+            Principal Software Engineer with 11+ years building high-throughput backend
+            platforms, distributed pipelines, and developer tooling across inventory,
+            banking, and healthcare.
+          </p>
+        </div>
+
+        <!-- Key impact strip -->
+        <div class="stats-strip reveal">
+          <div class="stat">
+            <p class="stat-value">11+ yrs</p>
+            <p class="stat-label">Backend platforms &amp; distributed systems</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">10×–200×</p>
+            <p class="stat-label">Performance &amp; SLA gains across enterprise systems</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">30M</p>
+            <p class="stat-label">Kafka messages delivered inside 25-minute windows</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">350+</p>
+            <p class="stat-label">Enterprise projects running built automation tools</p>
+          </div>
+        </div>
+
+        <div class="resume-layout">
+          <!-- Experience Timeline -->
+          <div class="reveal">
+            <h3 class="sub-heading">Experience</h3>
+            <div class="timeline">
+              <article class="role">
+                <div class="role-period">
+                  <span>Sept 2023 – Present</span>
+                  <span class="role-domain">Inventory · Bangalore</span>
+                </div>
+                <div>
+                  <h4 class="role-title">Dell Technologies</h4>
+                  <p class="role-position">Principal Software Engineer</p>
+                  <ul class="role-points">
+                    <li>Architected a configurable ingestion platform with a custom precompiled JSON rule engine, delivering a <strong>200× SLA improvement</strong> at native speed.</li>
+                    <li>Built and delivered a reusable Kafka ingestion framework in <strong>3 days</strong>, replacing 75% of legacy loaders as the standard pattern.</li>
+                  </ul>
+                  <details class="role-more">
+                    <summary>More highlights</summary>
+                    <ul class="role-points">
+                      <li>Designed pluggable Open/Closed procedure executors and standardized heterogeneous Elasticsearch ingestion via query abstraction and field aliasing.</li>
+                      <li>Created a reusable annotation-driven FastAPI framework enabling dynamic filtering, sorting, and projection with <strong>&gt;90% code reuse</strong>.</li>
+                      <li>Engineered a GraphQL-inspired REST field projection for recursive hierarchies, cutting consumer memory usage by <strong>&gt;75%</strong>.</li>
+                      <li>Led an 11-member team to <strong>94% CI/CD maturity</strong> and 98% security automation; Dynatrace observability cut MTTD/MTTR by 60%.</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+
+              <article class="role">
+                <div class="role-period">
+                  <span>May 2021 – Sept 2023</span>
+                  <span class="role-domain">Inventory · Bangalore</span>
+                </div>
+                <div>
+                  <h4 class="role-title">EY</h4>
+                  <p class="role-position">Senior Consultant</p>
+                  <ul class="role-points">
+                    <li>Architected a rule-driven event platform coalescing 6M source updates into <strong>30M Kafka messages</strong>, cutting latency from 90 min to under 25 min.</li>
+                    <li>Built a standardized configuration tool rolled out across <strong>350+ projects</strong>, reducing manual effort by 90% and eliminating manual errors.</li>
+                  </ul>
+                  <details class="role-more">
+                    <summary>More highlights</summary>
+                    <ul class="role-points">
+                      <li>Shipped self-service Git and Cloud Foundry automation removing platform-team bottlenecks.</li>
+                      <li>Automated complex Excel-based configuration generation, saving an average of 6 hours per input.</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+
+              <article class="role">
+                <div class="role-period">
+                  <span>Nov 2018 – May 2021</span>
+                  <span class="role-domain">Banking · Mumbai</span>
+                </div>
+                <div>
+                  <h4 class="role-title">LTI</h4>
+                  <p class="role-position">Senior Software Engineer</p>
+                  <ul class="role-points">
+                    <li>Designed an automated deployment pipeline adopted across teams, cutting release time from <strong>30 min to under 2 min</strong>.</li>
+                    <li>Guided the team to a <strong>5/5 Customer Satisfaction Index (CSI)</strong> rating in payment gateway banking.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="role">
+                <div class="role-period">
+                  <span>May 2018 – Sep 2018</span>
+                  <span class="role-domain">Healthcare · Mumbai</span>
+                </div>
+                <div>
+                  <h4 class="role-title">CitiusTech</h4>
+                  <p class="role-position">Senior Software Engineer</p>
+                  <ul class="role-points">
+                    <li>Delivered responsive UI and backend services from scratch in <strong>70% of the planned schedule</strong>.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="role">
+                <div class="role-period">
+                  <span>Apr 2015 – May 2018</span>
+                  <span class="role-domain">Retail Banking · Mumbai</span>
+                </div>
+                <div>
+                  <h4 class="role-title">Accenture</h4>
+                  <p class="role-position">Application Developer Analyst</p>
+                  <ul class="role-points">
+                    <li>Re-architected batch processing for a <strong>200× throughput jump</strong> (100K records / 7 hr → 1M / 20 min).</li>
+                    <li>Built a zero-bug KYC batch engine over <strong>8.2B-record datasets</strong>, producing daily outputs in under 4 min.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Compact Technical Index + Education -->
+          <aside class="resume-aside reveal">
+            <div>
+              <h3 class="sub-heading">Technical Expertise</h3>
+              <dl class="skill-list">
+                <div class="skill-row">
+                  <dt>Backend</dt>
+                  <dd>Java (8–21) · Spring Boot · Spring Batch · Python · FastAPI · REST APIs · GraphQL · Microservices</dd>
+                </div>
+                <div class="skill-row">
+                  <dt>Distributed</dt>
+                  <dd>Kafka · RabbitMQ · IBM MQ · Elasticsearch</dd>
+                </div>
+                <div class="skill-row">
+                  <dt>Databases</dt>
+                  <dd>Oracle · MongoDB · Redis · MySQL · SingleStore</dd>
+                </div>
+                <div class="skill-row">
+                  <dt>Cloud &amp; DevOps</dt>
+                  <dd>Kubernetes · AWS · Cloud Foundry · Jenkins · GitLab CI/CD · Git · SonarQube · Snyk</dd>
+                </div>
+                <div class="skill-row">
+                  <dt>AI &amp; Productivity</dt>
+                  <dd>GitHub Copilot · Claude · GPT · Windsurf · OpenRewrite</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div>
+              <h3 class="sub-heading">Education &amp; Certification</h3>
+              <div class="edu-list">
+                <div class="edu-item">
+                  <p class="edu-title">Generative AI Engineer</p>
+                  <p class="edu-meta">Dell &amp; SimpliLearn Collaborative Programme</p>
+                  <span class="edu-year">2025</span>
+                </div>
+                <div class="edu-item">
+                  <p class="edu-title">B.E. in Information Technology</p>
+                  <p class="edu-meta">University Institute of Technology, Burdwan University</p>
+                  <span class="edu-year">2014</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="resume-footnote">
+              This is an intentional snapshot—no downloadable PDF here. For full context,
+              connect on <a href="https://www.linkedin.com/in/arindam-biswas/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              or <a href="mailto:rb.arindam+github.io@gmail.com">send me an email</a>.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- About, Philosophy & Psychology --------------------------------------- -->
+    <section class="section-band section-band--subtle" id="notes">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Perspective</p>
+            <h2 class="section-title">Between <em>code</em> &amp; the frame</h2>
+          </div>
+          <p class="section-lead">
+            Engineering and photography look like opposite crafts until you realize
+            both are exercises in paying attention—and removing what doesn't belong.
+          </p>
+        </div>
+
+        <div class="about-grid reveal">
+          <figure class="portrait-frame">
+            <img class="protected-media" src="images/portrait.jpg" alt="Portrait of Arindam Biswas in a coral shirt and round glasses, looking thoughtfully to the side outdoors" width="800" height="800" draggable="false" loading="lazy" decoding="async" />
+            <figcaption>Arindam Biswas · Portrait</figcaption>
+          </figure>
+
+          <div class="about-prose">
+            <p class="pull-line">
+              “I enjoy creation, I love simplicity, and I’m still willing to wrestle with
+              complexity until only the essential idea remains.”
+            </p>
+            <p>
+              By trade, I architect distributed systems where latency, fault tolerance, and
+              clarity matter. I find deep satisfaction in taking monotonous, tangled work
+              and shaping it into something calm, reusable, and quietly fast.
+            </p>
+            <p>
+              Away from terminals, I carry a camera with no grand itinerary—mostly drawn to
+              mist, aging architecture, unguarded expressions, and the psychology of why
+              certain scenes make us pause. I read philosophy and behavioral thinking for
+              the same reason I debug systems: to see past the first assumption.
+            </p>
+          </div>
+        </div>
+
+        <div class="notes-grid reveal">
+          <article class="note-card">
+            <span class="note-num">01</span>
+            <h3 class="note-title">On Simplicity</h3>
+            <p class="note-body">
+              Simplicity is rarely the absence of effort; it is the residue left after
+              understanding a problem well enough to stop adding to it—whether in a rule
+              engine or a single frame.
+            </p>
+          </article>
+
+          <article class="note-card">
+            <span class="note-num">02</span>
+            <h3 class="note-title">On Perception</h3>
+            <p class="note-body">
+              We rarely see things as they are; we see what our habits predict. A camera
+              forces the same pause as a good mental model: look once more before naming
+              what is in front of you.
+            </p>
+          </article>
+
+          <article class="note-card">
+            <span class="note-num">03</span>
+            <h3 class="note-title">On Stillness</h3>
+            <p class="note-body">
+              Fog, twilight, and silence sharpen contrast. In distributed systems and in
+              ordinary days alike, knowing where to wait is often more consequential than
+              knowing how fast to run.
+            </p>
+          </article>
+        </div>
+
+        <div class="colophon-strip reveal">
+          <div class="colophon-item">
+            <strong>Languages</strong>Bangla · English · Hindi
+          </div>
+          <div class="colophon-item">
+            <strong>Off the clock</strong>Forests &amp; mountains · Physics · Sci-fi ideas · Anime · Lo-fi
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer ----------------------------------------------------- -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-inner reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="contact-title">Say hello—no <em>formality</em> required.</h2>
+          <p class="contact-copy">
+            Whether you want to talk distributed systems, engineering craft, photography,
+            or an idea worth turning over slowly, my inbox is open.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn--primary" href="mailto:rb.arindam+github.io@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
+              <span>Email Me</span>
+            </a>
+            <button class="btn btn--secondary" type="button" id="copy-email" data-email="rb.arindam+github.io@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+            <a class="btn btn--secondary" href="https://www.linkedin.com/in/arindam-biswas/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="text-link" href="https://github.com/rbarindam/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <footer class="site-footer">
+          <span>© 2026 Arindam Biswas · Bangalore, India</span>
+          <a class="footer-top" href="#top">
+            <span>Back to top</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5"></path>
+              <path d="m5 12 7-7 7 7"></path>
+            </svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-screen Lightbox Modal ------------------------------------------- -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="lightbox-title"
+  >
+    <div class="lightbox-top">
+      <span class="lightbox-counter" id="lightbox-counter">01 / 36</span>
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close viewer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-stage">
+      <button class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" type="button" aria-label="Previous photograph">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6"></path>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <div class="lightbox-frame">
+          <img id="lightbox-img" class="protected-media" src="" alt="" draggable="false" />
+        </div>
+      </figure>
+
+      <button class="lightbox-nav lightbox-nav--next" id="lightbox-next" type="button" aria-label="Next photograph">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m9 18 6-6-6-6"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-caption">
+      <h3 class="lightbox-title" id="lightbox-title"></h3>
+      <p class="lightbox-note" id="lightbox-note"></p>
+    </div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
 </html>
