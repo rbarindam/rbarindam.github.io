@@ -179,6 +179,10 @@
 
   /* 4. Gallery Filtering & Accessible Lightbox ---------------------------- */
   const curatedContainer = document.getElementById("gallery-curated");
+  const galleryCollapsible = document.getElementById("gallery-collapsible");
+  const galleryExpandBtn = document.getElementById("gallery-expand-btn");
+  const galleryExpandSymbol = document.getElementById("gallery-expand-symbol");
+  const galleryExpandLabel = document.getElementById("gallery-expand-label");
   const filteredContainer = document.getElementById("gallery-filtered");
   const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
   const galleryStatus = document.getElementById("gallery-status");
@@ -230,10 +234,14 @@
 
     if (filter === "all") {
       curatedContainer.classList.remove("hidden");
+      if (galleryCollapsible) galleryCollapsible.classList.remove("is-filtered");
       filteredContainer.classList.remove("active");
       filteredContainer.innerHTML = "";
       currentList = photos;
       if (galleryStatus) galleryStatus.textContent = `${photos.length} plates`;
+      if (isGalleryCollapsible && !isGalleryExpanded) {
+        updateGalleryCollapsedHeight();
+      }
       return;
     }
 
@@ -279,6 +287,7 @@
     });
 
     curatedContainer.classList.add("hidden");
+    if (galleryCollapsible) galleryCollapsible.classList.add("is-filtered");
     filteredContainer.classList.add("active");
     if (galleryStatus) {
       galleryStatus.textContent = `${currentList.length} ${
@@ -298,6 +307,168 @@
       trigger.addEventListener("click", () => openLightbox(i, photos, trigger));
     }
   });
+
+  /* Collapsible preview for the curated gallery -------------------------- */
+  const DESKTOP_ROWS_PREVIEW = 4;
+  const MOBILE_CARDS_PREVIEW = 5;
+  const mobileGalleryMq = window.matchMedia("(max-width: 720px)");
+  const curatedRows = curatedContainer
+    ? Array.from(curatedContainer.querySelectorAll(":scope > .gallery-row"))
+    : [];
+  let isGalleryExpanded = false;
+  let isGalleryCollapsible = false;
+  let collapsedHeight = 0;
+  let expandTimer = null;
+  let resizeRaf = null;
+
+  function setHiddenCardsInert(inert) {
+    if (!curatedContainer) return;
+    if (!inert) {
+      curatedCards.forEach((card) => card.removeAttribute("inert"));
+      return;
+    }
+    const isMobile = mobileGalleryMq.matches;
+    if (isMobile) {
+      curatedCards.forEach((card, idx) => {
+        if (idx >= MOBILE_CARDS_PREVIEW) card.setAttribute("inert", "");
+        else card.removeAttribute("inert");
+      });
+      return;
+    }
+    const cutoffCards = new Set();
+    curatedRows.slice(0, DESKTOP_ROWS_PREVIEW).forEach((row) => {
+      row.querySelectorAll(".photo-card").forEach((c) => cutoffCards.add(c));
+    });
+    curatedCards.forEach((card) => {
+      if (cutoffCards.has(card)) card.removeAttribute("inert");
+      else card.setAttribute("inert", "");
+    });
+  }
+
+  function computeCollapsedMetrics() {
+    if (!curatedContainer || curatedContainer.classList.contains("hidden")) return null;
+    const containerRect = curatedContainer.getBoundingClientRect();
+    if (!containerRect.width) return null;
+
+    if (mobileGalleryMq.matches) {
+      const targetCard = curatedCards[MOBILE_CARDS_PREVIEW - 1];
+      const peekCard = curatedCards[MOBILE_CARDS_PREVIEW];
+      if (!targetCard || !peekCard) return null;
+      const targetBottom = targetCard.getBoundingClientRect().bottom - containerRect.top;
+      const peekHeight = peekCard.getBoundingClientRect().height;
+      const peekOffset = Math.min(Math.round(peekHeight * 0.75), 220);
+      const gap = parseFloat(getComputedStyle(curatedContainer).gap) || 12;
+      return { height: Math.round(targetBottom + gap + peekOffset), veil: peekOffset };
+    }
+
+    const targetRow = curatedRows[DESKTOP_ROWS_PREVIEW - 1];
+    const peekRow = curatedRows[DESKTOP_ROWS_PREVIEW];
+    if (!targetRow || !peekRow) return null;
+    const targetBottom = targetRow.getBoundingClientRect().bottom - containerRect.top;
+    const peekHeight = peekRow.getBoundingClientRect().height;
+    const peekOffset = Math.min(Math.round(peekHeight * 0.85), 260);
+    const gap = parseFloat(getComputedStyle(curatedContainer).gap) || 16;
+    return { height: Math.round(targetBottom + gap + peekOffset), veil: peekOffset };
+  }
+
+  function updateGalleryCollapsedHeight() {
+    if (!galleryCollapsible || !curatedContainer) return;
+    const metrics = computeCollapsedMetrics();
+    if (!metrics) return;
+    collapsedHeight = metrics.height;
+    galleryCollapsible.style.setProperty("--gallery-veil-h", `${metrics.veil}px`);
+
+    if (!isGalleryCollapsible) {
+      isGalleryCollapsible = true;
+      galleryCollapsible.classList.add("is-collapsible", "is-collapsed");
+    }
+    if (!isGalleryExpanded) {
+      curatedContainer.style.maxHeight = `${collapsedHeight}px`;
+      setHiddenCardsInert(true);
+    }
+  }
+
+  function setGalleryExpanded(expanded) {
+    if (!galleryCollapsible || !curatedContainer || !galleryExpandBtn) return;
+    isGalleryExpanded = expanded;
+    clearTimeout(expandTimer);
+
+    galleryExpandBtn.setAttribute("aria-expanded", String(expanded));
+    if (galleryExpandSymbol) {
+      galleryExpandSymbol.textContent = expanded ? "−" : "+";
+    }
+    if (galleryExpandLabel) {
+      galleryExpandLabel.textContent = expanded ? "collapse" : "expand";
+    }
+
+    if (expanded) {
+      // Ensure every card inside the gallery is immediately visible on expand
+      curatedCards.forEach((card) => card.classList.add("is-visible"));
+      setHiddenCardsInert(false);
+      galleryCollapsible.classList.remove("is-collapsed");
+      galleryCollapsible.classList.add("is-expanded");
+
+      const fullHeight = curatedContainer.scrollHeight;
+      if (prefersReducedMotion) {
+        curatedContainer.style.maxHeight = "none";
+      } else {
+        curatedContainer.style.maxHeight = `${fullHeight}px`;
+        expandTimer = setTimeout(() => {
+          if (isGalleryExpanded) curatedContainer.style.maxHeight = "none";
+        }, 720);
+      }
+      return;
+    }
+
+    // Collapsing: lock current height first, force reflow, then animate down
+    const currentHeight = curatedContainer.scrollHeight;
+    curatedContainer.style.maxHeight = `${currentHeight}px`;
+    void curatedContainer.offsetHeight;
+
+    const metrics = computeCollapsedMetrics();
+    if (metrics) {
+      collapsedHeight = metrics.height;
+      galleryCollapsible.style.setProperty("--gallery-veil-h", `${metrics.veil}px`);
+    }
+    galleryCollapsible.classList.remove("is-expanded");
+    galleryCollapsible.classList.add("is-collapsed");
+    curatedContainer.style.maxHeight = `${collapsedHeight}px`;
+    setHiddenCardsInert(true);
+
+    // Gently keep the veil in view if the user collapsed from far below
+    const wrapRect = galleryCollapsible.getBoundingClientRect();
+    const foldPageY = wrapRect.top + window.scrollY + collapsedHeight;
+    const desiredScrollY = foldPageY - window.innerHeight + 96;
+    if (window.scrollY > desiredScrollY + 40) {
+      const gallerySection = document.getElementById("gallery");
+      const minScrollY = gallerySection ? gallerySection.offsetTop - 24 : 0;
+      window.scrollTo({
+        top: Math.max(desiredScrollY, minScrollY),
+        behavior: prefersReducedMotion ? "auto" : "smooth",
+      });
+    }
+  }
+
+  if (galleryCollapsible && galleryExpandBtn && curatedContainer) {
+    galleryExpandBtn.addEventListener("click", () => {
+      setGalleryExpanded(!isGalleryExpanded);
+    });
+
+    updateGalleryCollapsedHeight();
+    window.addEventListener("load", () => {
+      if (!isGalleryExpanded && !curatedContainer.classList.contains("hidden")) {
+        updateGalleryCollapsedHeight();
+      }
+    });
+    window.addEventListener("resize", () => {
+      if (resizeRaf) cancelAnimationFrame(resizeRaf);
+      resizeRaf = requestAnimationFrame(() => {
+        if (!isGalleryExpanded && !curatedContainer.classList.contains("hidden")) {
+          updateGalleryCollapsedHeight();
+        }
+      });
+    });
+  }
 
   // Wire hero plate button to open the matching photograph
   document.querySelectorAll("[data-open-slug]").forEach((el) => {

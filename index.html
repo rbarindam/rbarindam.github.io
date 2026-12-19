@@ -226,7 +226,8 @@
         </div>
 
         <!-- Curated editorial rows (flex ratio equals native width/height => zero cropping) -->
-        <div class="gallery-curated" id="gallery-curated">
+        <div class="gallery-collapsible" id="gallery-collapsible">
+          <div class="gallery-curated" id="gallery-curated">
           <div class="gallery-row">
             <figure
               class="photo-card reveal"
@@ -844,6 +845,21 @@
               </button>
             </figure>
           </div>
+          </div>
+
+          <div class="gallery-veil" aria-hidden="true"></div>
+          <div class="gallery-toggle-bar">
+            <button
+              class="gallery-expand-btn"
+              id="gallery-expand-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="gallery-curated"
+            >
+              <span class="gallery-expand-symbol" id="gallery-expand-symbol" aria-hidden="true">+</span>
+              <span id="gallery-expand-label">expand</span>
+            </button>
+          </div>
         </div>
 
         <!-- Populated dynamically by main.js when a filter tab other than All is selected -->
@@ -1113,7 +1129,7 @@
             <strong>Languages</strong>Bangla · English · Hindi
           </div>
           <div class="colophon-item">
-            <strong>Off the clock</strong>Forests &amp; mountains · Physics · Sci-fi ideas · Anime · Lo-fi
+            <strong>Off the clock</strong>Forests &amp; mountains · Long rides · Physics · Anime · Music
           </div>
         </div>
       </div>
