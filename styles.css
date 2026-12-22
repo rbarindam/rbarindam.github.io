@@ -291,8 +291,17 @@ button {
   overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--border);
+  border-radius: 10px;
   transition: transform 240ms var(--ease), box-shadow 240ms var(--ease), border-color 240ms var(--ease);
 }
+
+.project-preview { grid-column: 1 / -1; height: 190px; overflow: hidden; background: var(--bg); border-bottom: 1px solid var(--border); }
+.browser-bar { height: 27px; display: flex; align-items: center; gap: 5px; padding: 0 9px; background: #e7e5e1; color: #57534e; }
+.browser-bar i { width: 7px; height: 7px; border-radius: 50%; background: #c87568; }
+.browser-bar i:nth-child(2) { background: #d6ad5e; }
+.browser-bar i:nth-child(3) { background: #7ca47b; }
+.browser-bar span { margin: auto; font: 9px var(--font-sans); opacity: .75; }
+.project-preview iframe { display: block; width: 200%; height: 326px; border: 0; transform: scale(.5); transform-origin: top left; pointer-events: none; }
 
 .project-card:hover {
   transform: translateY(-4px);
