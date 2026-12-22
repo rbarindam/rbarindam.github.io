@@ -281,32 +281,30 @@ button {
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1rem, 2.4vw, 1.8rem);
+  gap: clamp(2rem, 4vw, 3.5rem);
 }
 
 .project-card {
-  display: grid;
-  grid-template-columns: minmax(130px, 0.8fr) minmax(0, 1.2fr);
-  min-height: 245px;
-  overflow: hidden;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  transition: transform 240ms var(--ease), box-shadow 240ms var(--ease), border-color 240ms var(--ease);
+  display: block;
+  min-width: 0;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  transition: none;
 }
 
-.project-preview { grid-column: 1 / -1; height: 190px; overflow: hidden; background: var(--bg); border-bottom: 1px solid var(--border); }
+.project-preview { aspect-ratio: 2460 / 1390; overflow: hidden; background: var(--bg); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-sm); transition: transform 240ms var(--ease), box-shadow 240ms var(--ease); }
+.project-card:hover .project-preview { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 .browser-bar { height: 27px; display: flex; align-items: center; gap: 5px; padding: 0 9px; background: #e7e5e1; color: #57534e; }
 .browser-bar i { width: 7px; height: 7px; border-radius: 50%; background: #c87568; }
 .browser-bar i:nth-child(2) { background: #d6ad5e; }
 .browser-bar i:nth-child(3) { background: #7ca47b; }
 .browser-bar span { margin: auto; font: 9px var(--font-sans); opacity: .75; }
-.project-preview iframe { display: block; width: 200%; height: 326px; border: 0; transform: scale(.5); transform-origin: top left; pointer-events: none; }
+.project-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-sm);
-  border-color: var(--border-strong);
+  border: 0;
 }
 
 .project-art {
@@ -333,24 +331,25 @@ button {
 .branch-one { width: 37%; top: 33%; left: 50%; transform: rotate(125deg); }
 .branch-two { width: 37%; top: 33%; left: 50%; transform: rotate(55deg); }
 .branch-three { height: 25%; width: 1px; top: 53%; left: 50%; }
-.project-info { padding: clamp(1.2rem, 2.4vw, 2rem); display: flex; flex-direction: column; align-items: flex-start; }
+.project-info { padding: 1.35rem 0 0; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); column-gap: 1.25rem; align-items: start; }
 .project-index { font: 0.64rem var(--font-mono); letter-spacing: .1em; color: var(--accent); }
-.project-info h3 { margin: .8rem 0 .45rem; font: 400 clamp(1.7rem, 2.8vw, 2.25rem)/1.05 var(--font-serif); }
-.project-info p { color: var(--text-muted); font-size: .9rem; line-height: 1.55; margin: 0 0 1.2rem; }
-.project-visit { margin-top: auto; color: var(--accent); font-size: .8rem; font-weight: 600; }
+.project-info h3 { grid-column: 1; margin: .45rem 0 0; font: 400 clamp(1.7rem, 2.8vw, 2.25rem)/1.05 var(--font-serif); }
+.project-info p { grid-column: 2; grid-row: 1 / span 2; color: var(--text-muted); font-size: .9rem; line-height: 1.65; margin: 0; }
+.project-visit { grid-column: 2; margin-top: .65rem; color: var(--accent); font-size: .8rem; font-weight: 600; }
 .project-visit span { display: inline-block; transition: transform 180ms var(--ease); }
 .project-card:hover .project-visit span { transform: translate(3px, -3px); }
 .projects-footnote { margin: 1.5rem 0 0; color: var(--text-faint); font: .72rem var(--font-mono); letter-spacing: .02em; }
+.projects-footnote { margin-top: calc(1.5rem + 7mm); }
 .projects-footnote span { color: var(--accent); margin-right: .4rem; }
+
+#projects .section-header { margin-bottom: calc(clamp(2rem, 4.5vw, 3.25rem) + 3mm); }
 
 @media (max-width: 980px) {
   .project-grid { grid-template-columns: 1fr; }
-  .project-card { min-height: 220px; grid-template-columns: minmax(150px, .75fr) minmax(0, 1.25fr); }
 }
 @media (max-width: 520px) {
-  .project-card { grid-template-columns: 1fr; }
-  .project-art { min-height: 125px; }
-  .project-info { min-height: 205px; }
+  .project-info { grid-template-columns: 1fr; }
+  .project-info p, .project-visit { grid-column: 1; grid-row: auto; margin-top: .75rem; }
 }
 
 /* Header & Navigation ---------------------------------------------------- */
