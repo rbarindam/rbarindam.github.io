@@ -294,8 +294,8 @@ button {
   transition: none;
 }
 
-.project-preview { position: relative; aspect-ratio: 2460 / 1390; overflow: hidden; background: var(--bg); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-sm); transition: transform 240ms var(--ease), box-shadow 240ms var(--ease); }
-.project-card:hover .project-preview { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.project-preview { position: relative; margin: 0 -6mm;   aspect-ratio: 2460 / 1390; overflow: hidden; border-radius: 14px; transition: transform 240ms var(--ease); }
+.project-card:hover .project-preview { transform: translateY(-4px); }
 .browser-bar { height: 27px; display: flex; align-items: center; gap: 5px; padding: 0 9px; background: #e7e5e1; color: #57534e; }
 .browser-bar i { width: 7px; height: 7px; border-radius: 50%; background: #c87568; }
 .browser-bar i:nth-child(2) { background: #d6ad5e; }
