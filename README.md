@@ -7,7 +7,7 @@ Personal corner of the internet: a little about my work as a software engineer, 
 ## What's here
 
 - **Photography** — frames gathered between trains, monsoons, and quiet afternoons, with filters and a full-size viewer.
-- **Laboratory** — a couple of personal projects: [Bookmarks](https://rbarindam.github.io/bookmarks/) and [Family Tree](https://rbarindam.github.io/family-tree/).
+- **Laboratory** — personal projects: [Bookmarks](https://rbarindam.github.io/bookmarks/), [Family Tree](https://rbarindam.github.io/family-tree/), and [Hearth](https://rbarindam.github.io/hearth/).
 - **Journey** — experience, technical expertise, and education.
 - **About** — a few notes on simplicity, perception, and stillness.
 
